@@ -1,0 +1,6 @@
+{"turn": 0, "prompt": "Describe a quiet morning at a mountain lake.", "model": "qwen3.5:9b", "predicted_n": 250, "predicted_ms": 10605.780417, "prompt_n": 21, "prompt_ms": 185.756125, "tok_per_s": 23.572051293771377}
+{"turn": 1, "prompt": "Summarize the causes of the French Revolution in a paragraph.", "model": "qwen3.5:9b", "predicted_n": 209, "predicted_ms": 8258.901709, "prompt_n": 294, "prompt_ms": 1260.805666, "tok_per_s": 25.306028254609902}
+{"turn": 2, "prompt": "Give me advice for preparing for a job interview.", "model": "qwen3.5:9b", "predicted_n": 250, "predicted_ms": 9831.863791, "prompt_n": 523, "prompt_ms": 1088.315999, "tok_per_s": 25.42752883017437}
+{"turn": 3, "prompt": "Write a short story opening about a lighthouse keeper.", "model": "qwen3.5:9b", "predicted_n": 250, "predicted_ms": 10189.106042, "prompt_n": 794, "prompt_ms": 1266.613917, "tok_per_s": 24.53600924060341}
+{"turn": 4, "prompt": "Explain why the sky is blue to a ten-year-old.", "model": "qwen3.5:9b", "predicted_n": 220, "predicted_ms": 8587.167167, "prompt_n": 1067, "prompt_ms": 1274.421958, "tok_per_s": 25.61962469362977}
+{"turn": 5, "prompt": "What are good habits for getting better sleep?", "model": "qwen3.5:9b", "predicted_n": 250, "predicted_ms": 8658.267708, "prompt_n": 1306, "prompt_ms": 1107.813626, "tok_per_s": 28.874136077937038}

@@ -1,0 +1,30 @@
+{
+ "bytes": {
+  "routed_experts": 20703084544,
+  "per_layer_embedding_table": 11520258048,
+  "full_attention": 337282048,
+  "linear_attention": 1077680640,
+  "router_and_connections": 495890432,
+  "shared_experts": 136192000,
+  "token_embedding": 349634560,
+  "output_layer": 544833536,
+  "draft_head": 8724480,
+  "norms_and_small": 0
+ },
+ "tensors": {
+  "router_and_connections": 293,
+  "shared_experts": 164,
+  "linear_attention": 210,
+  "full_attention": 110,
+  "output_layer": 4,
+  "routed_experts": 123,
+  "draft_head": 6,
+  "token_embedding": 1,
+  "per_layer_embedding_table": 1
+ },
+ "files": {
+  "Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf": 23664328800,
+  "Qwen4-35B-A3B-UD-Q4_K_M-00002-of-00002.gguf": 11520258240
+ },
+ "total_bytes": 35173580288
+}

@@ -1,0 +1,13 @@
+# environments and downloaded models
+.venv/
+.hf_cache/
+__pycache__/
+.DS_Store
+
+# generated reading pages (rebuild with build_article.py)
+build/
+figures/.*.html
+
+# working notes and reference PDFs kept outside the project record
+HANDOFF.md
+/*.pdf

@@ -1,0 +1,29 @@
+
+=== uniform random: 400 generated tokens, 4 layers, 64 experts, top-8 ===
+Concentration (avg over layers): 28.8 experts cover 50% of routing, 48.8 cover 80%, 56.0 cover 90%  (uniform would be 32/51/58); unused experts/layer 0.0; busiest expert takes 2.0% (uniform 1.6%)
+Locality: token t reuses 12.4% of token t-1's experts (random 12.5%)
+ cache C/E   random      LRU  static*
+   8/64       12.5%    12.3%    15.4%
+  16/64       25.0%    25.1%    29.3%
+  32/64       50.0%    50.4%    55.5%
+  * static = the C most-used experts of this same run (optimistic, hindsight).
+
+=== sticky (6/8 reused): 400 generated tokens, 4 layers, 64 experts, top-8 ===
+Concentration (avg over layers): 24.0 experts cover 50% of routing, 44.5 cover 80%, 53.2 cover 90%  (uniform would be 32/51/58); unused experts/layer 0.0; busiest expert takes 2.8% (uniform 1.6%)
+Locality: token t reuses 75.8% of token t-1's experts (random 12.5%)
+ cache C/E   random      LRU  static*
+   8/64       12.5%    75.6%    19.9%
+  16/64       25.0%    79.0%    36.3%
+  32/64       50.0%    85.8%    63.3%
+  * static = the C most-used experts of this same run (optimistic, hindsight).
+
+=== skewed popularity: 400 generated tokens, 4 layers, 64 experts, top-8 ===
+Concentration (avg over layers): 15.0 experts cover 50% of routing, 40.2 cover 80%, 51.2 cover 90%  (uniform would be 32/51/58); unused experts/layer 0.0; busiest expert takes 3.9% (uniform 1.6%)
+Locality: token t reuses 17.9% of token t-1's experts (random 12.5%)
+ cache C/E   random      LRU  static*
+   8/64       12.5%    17.9%    29.0%
+  16/64       25.0%    34.6%    54.4%
+  32/64       50.0%    63.1%    72.3%
+  * static = the C most-used experts of this same run (optimistic, hindsight).
+
+selftest OK
